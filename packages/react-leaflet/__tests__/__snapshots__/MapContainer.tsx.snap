@@ -101,6 +101,7 @@ exports[`MapContainer re-renders the containing div 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
@@ -234,6 +235,7 @@ exports[`MapContainer renders the containing div 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >

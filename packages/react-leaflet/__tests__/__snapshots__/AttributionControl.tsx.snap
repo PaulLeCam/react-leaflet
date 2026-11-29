@@ -98,6 +98,7 @@ exports[`AttributionControl renders and unmounts 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
@@ -133,6 +134,7 @@ exports[`AttributionControl renders and unmounts 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >

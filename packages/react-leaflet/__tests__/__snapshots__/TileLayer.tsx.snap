@@ -136,6 +136,7 @@ exports[`TileLayer renders 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
@@ -311,6 +312,7 @@ exports[`TileLayer renders 2`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >

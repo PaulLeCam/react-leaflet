@@ -179,6 +179,7 @@ exports[`Pane can unmount and remount with the same name 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
@@ -319,6 +320,7 @@ exports[`Pane can unmount and remount with the same name 2`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
@@ -530,6 +532,7 @@ exports[`Pane can unmount and remount with the same name 3`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
@@ -709,6 +712,7 @@ exports[`Pane renders 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
@@ -888,6 +892,7 @@ exports[`Pane renders in Strict Mode 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
@@ -1106,6 +1111,7 @@ exports[`Pane renders nested panes 1`] = `
         >
           <a
             href="https://leafletjs.com"
+            lang="en"
             target="_blank"
             title="A JavaScript library for interactive maps"
           >
