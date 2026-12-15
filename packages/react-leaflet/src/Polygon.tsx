@@ -25,8 +25,10 @@ export const Polygon = createPathComponent<LeafletPolygon, PolygonProps>(
     )
   },
   function updatePolygon(layer, props, prevProps) {
-    if (props.positions !== prevProps.positions) {
-      layer.setLatLngs(props.positions)
+    const { positions, ...options } = props
+    if (positions !== prevProps.positions) {
+      layer.setLatLngs(positions)
     }
+    layer.setStyle(options)
   },
 )
