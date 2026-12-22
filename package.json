@@ -3,29 +3,28 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.30.1",
   "scripts": {
     "lint": "biome check --write ./example ./packages",
     "lint:ci": "biome ci ./example ./packages",
     "test": "pnpm run -r test:unit",
-    "build": "turbo run build:clean && pnpm run -r build:types && turbo run build:js"
+    "build": "turbo run build"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.11",
     "@skypack/package-check": "^0.2.2",
-    "@swc/cli": "^0.8.2",
-    "@swc/core": "^1.16.22",
+    "@swc/core": "^1.16.32",
     "@swc/jest": "^0.2.39",
     "@testing-library/react": "^16.3.3",
     "@types/jest": "^30.0.0",
     "@types/warning": "^3.0.4",
-    "del-cli": "^8.0.1",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "leaflet": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "turbo": "^2.11.13",
+    "tsdown": "^0.23.11",
+    "turbo": "^2.11.17",
     "typescript": "catalog:"
   },
   "jest": {

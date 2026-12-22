@@ -1,7 +1,10 @@
 {
+  "globalDependencies": ["tsconfig.build.json", "tsdown.config.ts"],
   "tasks": {
-    "build:clean": {},
-    "build:js": {},
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["lib/**"]
+    },
     "test:unit": {}
   }
 }

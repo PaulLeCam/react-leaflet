@@ -10,9 +10,7 @@ import {
 import type { InteractiveLayerProps } from './layer.js'
 
 export type MediaOverlay =
-  | LeafletImageOverlay
-  | LeafletSVGOverlay
-  | LeafletVideoOverlay
+  LeafletImageOverlay | LeafletSVGOverlay | LeafletVideoOverlay
 
 export interface MediaOverlayProps<T extends MediaOverlay = LeafletImageOverlay>
   extends ImageOverlayOptions,
